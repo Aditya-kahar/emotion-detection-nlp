@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emotion Detector</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <h1>Emotion Detector</h1>
+  <p class="sub">Type a sentence and the model will guess the emotion.</p>
+  <textarea id="text" rows="4" placeholder="e.g. I am feeling very happy today"></textarea>
+  <div class="chips" id="chips"></div>
+  <button id="go">Analyze</button>
+  <p id="error" class="error" hidden></p>
+  <section id="result" hidden>
+    <div class="top"><span id="emoji"></span>
+      <div><div id="label"></div><div id="conf" class="sub"></div></div></div>
+    <div id="bars"></div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
