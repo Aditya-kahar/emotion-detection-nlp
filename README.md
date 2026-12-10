@@ -4,7 +4,7 @@ A web app that reads a sentence and predicts the emotion behind it — **joy, sa
 
 The model is a **TF-IDF + XGBoost** text classifier trained on a labelled emotion dataset, served through a **FastAPI** backend with a lightweight **HTML/CSS/JavaScript** frontend.
 
-        ![alt text](<Screenshot 2026-11-26 211347.png>)
+      
 
 ---
 
