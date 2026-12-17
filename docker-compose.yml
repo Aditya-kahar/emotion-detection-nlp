@@ -1,0 +1,7 @@
+services:
+  emotion-detector:
+    build: .
+    container_name: emotion-detector
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
