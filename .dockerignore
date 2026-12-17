@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+ML workflow and training data/
+README.md
+files.zip
+*.png
+.git/
+.gitignore
+.vscode/
+.idea/
+Dockerfile
+.dockerignore
